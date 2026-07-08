@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0025/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0025/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0025_001-T.yaml, hash: 'sha256:edfa1a286d18d86f9659730b6bcd774c96797351809958eb0f9b01793509d5d3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0025_001-T.markers.yaml, hash: 'sha256:e4f343bc7b176e7c517e95b67c6197bcc85a56c04232166bf16dda9f9fc96dee'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9409
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0025_T_001-0062b11.h.1
+    span:
+    - body
+    - 0
+    - 9409
+  label: 華嚴論草
+  type: section
+  level: 2
+metadata:
+  title: 華嚴論草
+  identifiers:
+    krp: KR6t0025
+    canon: T
+    vol: '72'
+    'no': '2329'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0025.xml
+  edition:
+    short: T
+hash: sha256:978647b44586ec6d9836fac30ad20fdb3b8d393158900d2bc844b81a838df4fc
